@@ -1,0 +1,17 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  margin: 0;
+  background-color: lightcyan;
+  font-size: medium;
+  text-align: center;
+}
+h1 {
+  color: darkred;
+}
+h3{
+  color : darkmagenta
+}
+a {
+  color: #00B7FF;
+}
